@@ -7,6 +7,11 @@ Zwei kostenlose Windows-Programme für Aufnahmen von OnlineTVRecorder, von Spind
 
 Beide Programme gibt es auf Deutsch und Englisch. *Both programs are available in German and English.*
 
+Anleitungen als PDF / *User guides (PDF)*:
+
+- TeleFlow: [Deutsch](https://github.com/Spindizzy2000/TeleFlow-Download/raw/main/Anleitungen/TeleFlow-Anleitung-Deutsch.pdf) · [English](https://github.com/Spindizzy2000/TeleFlow-Download/raw/main/Anleitungen/TeleFlow-Guide-English.pdf)
+- TeleCut: [Deutsch](https://github.com/Spindizzy2000/TeleFlow-Download/raw/main/Anleitungen/TeleCut-Anleitung-Deutsch.pdf) · [English](https://github.com/Spindizzy2000/TeleFlow-Download/raw/main/Anleitungen/TeleCut-Guide-English.pdf)
+
 ## Einrichten
 
 1. Die [.NET 10 Desktop Runtime (x64)](https://dotnet.microsoft.com/download/dotnet/10.0) installieren.
@@ -29,6 +34,8 @@ Neue Versionen zeigt TeleFlow unter „Info“ an und installiert sie dort auf K
 Ein eigenes, kostenloses Windows-Programm für die fertigen Filme, auf Deutsch und Englisch. Es benennt sie um, legt jeden in seinen Ordner und holt Beschreibung (`.nfo`) und Bilder dazu. In der Liste sieht man sofort, bei welchem Film noch etwas fehlt.
 
 *TeleMedia renames finished films, puts each one in its own folder and adds details (`.nfo`) and artwork. Available in German and English.*
+
+Anleitung als PDF / *User guide (PDF)*: [Deutsch](https://github.com/Spindizzy2000/TeleFlow-Download/raw/main/Anleitungen/TeleMedia-Anleitung-Deutsch.pdf) · [English](https://github.com/Spindizzy2000/TeleFlow-Download/raw/main/Anleitungen/TeleMedia-Guide-English.pdf)
 
 1. Die [.NET 10 Desktop Runtime (x64)](https://dotnet.microsoft.com/download/dotnet/10.0) installieren, falls noch nicht vorhanden.
 2. [`TeleMedia.exe`](https://github.com/Spindizzy2000/TeleFlow-Download/raw/main/TeleMedia.exe) in einen eigenen Ordner oder neben `TeleFlow.exe` legen. Neben TeleFlow findet es auch dessen FFmpeg und liest damit Länge, Bild und Ton der Filme.
