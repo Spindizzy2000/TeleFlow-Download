@@ -1,6 +1,6 @@
 # TeleFlow und TeleCut
 
-Zwei kostenlose Windows-Programme für Aufnahmen von OnlineTVRecorder, von Spindizzy.
+Zwei kostenlose Windows-Programme für Aufnahmen von OnlineTVRecorder.
 
 - **TeleFlow** dekodiert Aufnahmen (`.otrkey`, `.otr2`), holt die Schnittliste von cutlist.at und schneidet bildgenau.
 - **TeleCut** ist der Editor für eigene Schnittlisten. TeleFlow öffnet ihn über „Selbst schneiden“.
