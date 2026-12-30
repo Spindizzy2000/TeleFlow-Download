@@ -1,4 +1,4 @@
 [
-  { "datei": "TeleFlow.exe", "version": "1.7.0", "sha256": "6737d7f384b4d714a283f4c32da1c8d432232921998e73ba3ed29ac5aaeafcf7" },
-  { "datei": "TeleCut.exe", "version": "0.4.0", "sha256": "5ce38fd1d5bc8b9d3fdfa45c2f05903e84eabf9f346e8a74ff12bd1a03119577" }
+  { "datei": "TeleFlow.exe", "version": "1.8.0", "sha256": "d355597cb1a1ed1c54e1287c62c44929cab461896198e5ee4141fbc08494c643" },
+  { "datei": "TeleCut.exe", "version": "0.4.1", "sha256": "e931f7a37982554eae0d120e15ade22dd45c604a0d105b2aa551665e6f4add71" }
 ]
