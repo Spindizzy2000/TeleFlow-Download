@@ -2,7 +2,7 @@
 
 <p align="center"><a href="https://github.com/Spindizzy2000/TeleFlow-Download/raw/main/TeleFlow.exe"><img src="Bilder/Knopf-TeleFlow-Deutsch.png" width="278" alt="TeleFlow herunterladen"></a></p>
 
-<p align="center">Kostenlos für Windows, auf Deutsch und Englisch<br>
+<p align="center">Kostenloser Download für Windows, auf Deutsch und Englisch<br>
 <a href="#zusatzprogramme">Zusatzprogramme</a> &nbsp;|&nbsp; <a href="#einrichten">Einrichten</a> &nbsp;|&nbsp; <a href="#anleitungen">Anleitungen</a> &nbsp;|&nbsp; <a href="README.en.md">English</a></p>
 
 # TeleFlow, das Hauptprogramm
